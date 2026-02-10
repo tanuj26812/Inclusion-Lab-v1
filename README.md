@@ -71,7 +71,7 @@ Automation: Created startup and cleanup scripts for the lab environment.
 Clone the repository:
 
 Bash
-git clone https://github.com/your-username/InclusionLab.git
+git clone https://github.com/tanuj26812/InclusionLab.git
 cd InclusionLab
 Start the lab:
 
